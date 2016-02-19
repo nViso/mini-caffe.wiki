@@ -25,7 +25,7 @@ In file 3rdparty/glog/src/windows/port.cc change the snprintf function with:
 # Protobuf
 Download the protobuf project from the official master branch and replace the folders from our project to with the folders from the official page.
 When using Cmake use the following flag instead:
--Dprotobuf:BUILD_TESTS=OFF
+-Dprotobuf_BUILD_TESTS=OFF
 
 # copydep.bat
 replace copy 3rdparty\src\protobuf\cmake\build\Debug\libprotobuf.lib 3rdparty\lib\libprotobufd.lib
